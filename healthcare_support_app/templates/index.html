@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Healthcare Support</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h2>Patient Support Form</h2>
+
+<form method="POST">
+    <input type="text" name="name" placeholder="Your Name" required><br><br>
+    <input type="email" name="email" placeholder="Email" required><br><br>
+    <textarea name="issue" placeholder="Describe your issue" required></textarea><br><br>
+    <button type="submit">Submit</button>
+</form>
+
+{% if response %}
+<p class="response">{{ response }}</p>
+{% endif %}
+
+<hr>
+
+<h3>FAQ Chatbot (Concept)</h3>
+<p><b>Q:</b> How can I get medical support?</p>
+<p><b>A:</b> Fill the form above and our NGO team will reach out.</p>
+
+<p><b>Q:</b> Is this service free?</p>
+<p><b>A:</b> Yes, Jarurat Care provides free support.</p>
+
+</body>
+</html>

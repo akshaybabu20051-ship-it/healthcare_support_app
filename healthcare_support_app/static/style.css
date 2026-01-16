@@ -1,0 +1,39 @@
+body {
+    font-family: Arial;
+    padding: 40px;
+    background: #f5f5f5;
+    text-align: center;
+    background-color: rgb(231, 231, 231);
+}
+
+form {
+    border: 3px solid black;
+    background: white;
+    padding: 20px;
+    width: 300px;
+    border-radius: 6px;
+    text-align:  center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    align-items: center;
+    margin: auto;
+
+}
+
+input, textarea {
+    width: 80%;
+    padding: 10px;
+    border: 2px solid black;
+}
+
+button {
+    background: #2e8b57;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.response {
+    color: green;
+    font-weight: bold;
+}
